@@ -1,0 +1,13 @@
+# ReplayLerobot.srv
+
+# Request
+string robot_type
+string robot_port
+string robot_id
+string repo_id
+int32 replay_episode
+
+---
+# Response
+bool success
+string message

@@ -1,0 +1,25 @@
+# EvalRobot.srv
+# Request
+# Robot configuration
+string robot_type           # Robot type (e.g., so100_follower, so101_follower)
+string robot_port           # Robot port (e.g., /dev/ttyACM0)
+string robot_id             # Robot ID (e.g., follower_0)
+string cameras_config       # Camera configuration as YAML string
+
+# Policy configuration
+string policy_host          # Policy server host (e.g., 127.0.0.1)
+int32 policy_port           # Policy server port (e.g., 5555)
+
+# Evaluation configuration
+string lang_instruction     # Language instruction for the task
+
+# Not necessary
+int32 action_horizon        # Number of actions to execute from action chunk
+bool play_sounds            # Whether to play sounds during evaluation
+int32 timeout               # Timeout in seconds (0 for no timeout)
+bool show_images            # Whether to show camera images
+
+---
+# Response
+bool success                # Whether the service call was successful
+string message              # Status message or error description
