@@ -35,6 +35,7 @@ setup(
             'text_to_speech = tutor_bot.text_to_speech:main',
             'event_selector = tutor_bot.event_selector:main',
             'event_selector1 = tutor_bot.event_selector1:main',
+            'event_selector12 = tutor_bot.event_selector12:main',
 
         ],
     },

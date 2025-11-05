@@ -87,12 +87,11 @@
     "5. Replying after students message or query",
     "  - If replying to students message be follow the instructions in tutoring style 3. **Tutoring style: SOCRATIC** section.",
 
-    "6. Whenever Clock Event (120 seconds) occurs with Pick: ",
-    "  - Refer to the decision mentioned in the Task Decision in Event Data. Implement the Task Decision: assign correct task.",
+    "6. Clock Event (120 seconds) Decisions ",
+    "  - Refer to the decision mentioned in the Decision section. Strictly implement the decision, irrespective of what has happened before",
     "  - Assign independent tasks to robots unless the decision is to slow down",
-    "  - If Task decision is about picking then ONLY pick, then DO NOT message to student... ",
-    "  - Socratic reply DOES NOT apply for Clock Event",
-    "  - If the decision is to ask the student to slow down, then do that DO NOT pick"
+    "  - If Decision is about picking then ONLY pick, then DO NOT message to student... ",
+    "  - IMPORTANT: If the decision is to ask the student to slow down, then do that DO NOT pick"
 
     
   ],

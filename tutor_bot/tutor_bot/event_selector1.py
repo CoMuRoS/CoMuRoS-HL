@@ -23,7 +23,11 @@ class EventSelector(Node):
         self.hand_speed = ""
         # self.hand_movement = ""
         self.emotion = ""
+                # List of gear pairs
+        self.gears = [["green", "red"], ["brown", "small yellow"], ["grey", "yellow"]]
 
+        # Store the last picked pair index
+        self.last_index = None
 
         self.gear_data = {
             'red' : False,
@@ -109,7 +113,41 @@ class EventSelector(Node):
     def emotion_callback(self, msg: String):
         self.emotion = msg.data.strip()
         # self.get_logger().info(f"Updated emotion: {self.emotion}")
+   
 
+    def pick_gears(self):
+        import numpy as np
+        from pathlib import Path
+
+        # File to store last index
+        last_index_file = Path('/tmp/last_index.npy')
+
+        # Load last index if file exists
+        if last_index_file.exists():
+            try:
+                self.last_index = int(np.load(last_index_file))
+            except Exception:
+                self.last_index = None
+
+        # Choose a new index different from last_index
+        possible_indices = [i for i in range(len(self.gears)) if i != self.last_index]
+        if not possible_indices:
+            possible_indices = list(range(len(self.gears)))  # fallback
+
+        new_index = random.choice(possible_indices)
+        self.last_index = new_index
+
+        # Save the last index for persistence
+        try:
+            np.save(last_index_file, np.array(self.last_index))
+        except Exception as e:
+            self.get_logger().error(f"Failed to save last_index: {e}")
+
+        gear1, gear2 = self.gears[new_index]
+        pair_pick_str = f"Assign task to both robots, Lerobot1 pick {gear1} and Lerobot2 pick {gear2}"
+        return pair_pick_str
+
+    
     # --- Decision logic following A → B → C → D ---
     def evaluate_events(self):
         prompt = ""
@@ -136,8 +174,8 @@ class EventSelector(Node):
             # prompt = "Both LeRobot1 and LeRobot2, choose any one pair of gears or components and show them."
 
             # prompt = "LeRobot1 and LeRobot2, pick any PAIR of gears that join CORRECTLY according to assembly data **which has not been picked before**"
-            prompt = "Refer the **ASSEMBLY DATA and HISTORY** to allocate LeRobot1 and LeRobot2, to pick any unexplored PAIR of gears. Use Assembly data to find a valid pair. Use recent history to know which pair is more unexplored. Both robots should  work together to pick a VALID PAIR that meshes."
-
+            # prompt = "Refer the sections Task specific Assembly Data and section Chat History and Time: to allocate LeRobot1 and LeRobot2, to pick any unexplored PAIR of gears. Use Assembly data to find a valid pair which hasn't been picked recently as per history. Both Lerobots robots should work together to pick a VALID PAIR that meshes."
+            prompt=self.pick_gears()
             self.get_logger().info(f"{prompt}")
 
 

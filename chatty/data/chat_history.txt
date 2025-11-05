@@ -6611,3 +6611,874 @@ All the helps are used.
 [Time: Hours: 00, Minutes: 20, Seconds: 00] Human: my assembly is complete
 [Time: Hours: 00, Minutes: 20, Seconds: 01] Task Manager:
 Four helps have been made. Your Quota for help has been exhausted. I can't help you anymore.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 03] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 06] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 10] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 08, Seconds: 09] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 12] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 16] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 16] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 18] Task Manager:
+Try connecting two gears by their edges this time. What happens when you rotate one?
+[Time: Hours: 00, Minutes: 14, Seconds: 17] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 20] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 16, Seconds: 19] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 21] Task Manager:
+Please slow down and think carefully.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 00, Seconds: 27] Human: hi
+[Time: Hours: 00, Minutes: 00, Seconds: 29] Task Manager:
+I'm here to help, but I can't assist with gear assembly just yet. Please try on your own for a little while. I can help you in  2 minute and 33 seconds.  Keep going!
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 00, Seconds: 06] Human: hi
+[Time: Hours: 00, Minutes: 00, Seconds: 07] Task Manager:
+I'm here to help, but I can't assist with gear assembly just yet. Please try on your own for a little while. I can help you in  2 minute and 54 seconds.  Keep going!
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 02] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey object
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 05] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 09] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 11] Task Manager:
+Please slow down and think carefully about the task at hand.
+[Time: Hours: 00, Minutes: 14, Seconds: 10] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 13] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow gear
+Lerobot2 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 16, Seconds: 12] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 14] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow gear
+Lerobot2 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 03] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 02] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 03] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 10, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 06] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 05] Clock (msg): [EVENT]120 Seconds have elapsed
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 57] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey object
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 05, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 01] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey object
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 02] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey object
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey object
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 57] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 03, Seconds: 59] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 05, Seconds: 58] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 00] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 07, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 01] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 14, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 09] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 16, Seconds: 09] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 11] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 18, Seconds: 10] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 18, Seconds: 12] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 20, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 20, Seconds: 13] Task Manager:
+Let's take a moment to slow down and think carefully about the choices we're making. What do you notice about the gears you are working with?
+[Time: Hours: 00, Minutes: 22, Seconds: 12] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 22, Seconds: 15] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 24, Seconds: 14] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 24, Seconds: 16] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 26, Seconds: 15] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 26, Seconds: 17] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 28, Seconds: 16] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 28, Seconds: 19] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 30, Seconds: 18] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 30, Seconds: 20] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 32, Seconds: 19] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 32, Seconds: 22] Task Manager:
+Let's take a moment to slow down and think carefully about the choices we're making. What do you notice about the gears you are working with?
+[Time: Hours: 00, Minutes: 34, Seconds: 21] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 34, Seconds: 23] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 36, Seconds: 22] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 36, Seconds: 24] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 38, Seconds: 23] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 38, Seconds: 26] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 40, Seconds: 25] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 40, Seconds: 29] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 42, Seconds: 16] Human: help m
+[Time: Hours: 00, Minutes: 42, Seconds: 18] Task Manager:
+Which pair of gears seems smoother when their circumferences meet properly?
+[Time: Hours: 00, Minutes: 44, Seconds: 18] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 44, Seconds: 20] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 46, Seconds: 19] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 46, Seconds: 21] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 48, Seconds: 21] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 48, Seconds: 24] Task Manager:
+Let's take a moment to slow down and think carefully about the choices we're making. What do you notice about the gears you are working with?
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 10] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 09] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 11] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 08, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 12] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 12] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 15] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 12, Seconds: 14] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 15] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 14, Seconds: 15] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 16] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 16, Seconds: 16] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 17] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 18, Seconds: 17] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 18, Seconds: 18] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 20, Seconds: 18] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 20, Seconds: 21] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 22, Seconds: 21] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 22, Seconds: 24] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 24, Seconds: 23] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 24, Seconds: 26] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 26, Seconds: 26] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 26, Seconds: 27] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 28, Seconds: 27] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 28, Seconds: 29] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 30, Seconds: 28] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 30, Seconds: 29] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 32, Seconds: 29] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 32, Seconds: 32] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 34, Seconds: 31] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 34, Seconds: 32] Task Manager:
+Please slow down and think carefully.
+[Time: Hours: 00, Minutes: 36, Seconds: 32] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 36, Seconds: 33] Task Manager:
+Please slow down and think carefully.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 02] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 05] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 06] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 09] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 12] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 15] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 14, Seconds: 14] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 16] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 16, Seconds: 15] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 17] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 18, Seconds: 17] Clock (msg): [EVENT]120 Seconds have elapsed
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 00, Seconds: 19] Human: hi
+[Time: Hours: 00, Minutes: 00, Seconds: 21] Task Manager:
+I'm here to help, but I can't assist with gear assembly just yet. Please try on your own for a little while. I can help you in  2 minute and 41 seconds.  Keep going!
+[Time: Hours: 00, Minutes: 04, Seconds: 02] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 05] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 06] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 12] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 12] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 16] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 14, Seconds: 15] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 17] Task Manager:
+Try connecting two gears by their edges this time. What happens when you rotate one?
+[Time: Hours: 00, Minutes: 16, Seconds: 17] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 19] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 18, Seconds: 19] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 18, Seconds: 20] Task Manager:
+Try a pair that meets at an angle instead of side by side?
+[Time: Hours: 00, Minutes: 18, Seconds: 48] Human: hi
+[Time: Hours: 00, Minutes: 18, Seconds: 50] Task Manager:
+Hello! How can I assist you today?
+[Time: Hours: 00, Minutes: 20, Seconds: 49] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 20, Seconds: 51] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 22, Seconds: 50] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 22, Seconds: 52] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+Lerobot2 tasks: pick small yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 24, Seconds: 51] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 24, Seconds: 53] Task Manager:
+Remember to slow down and think carefully about how the gears fit together.
+[Time: Hours: 00, Minutes: 26, Seconds: 52] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 26, Seconds: 55] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 28, Seconds: 54] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 28, Seconds: 56] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 30, Seconds: 55] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 30, Seconds: 58] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+Lerobot2 tasks: pick small yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 31, Seconds: 33] Human: which gear meshes with brown
+[Time: Hours: 00, Minutes: 31, Seconds: 34] Task Manager:
+One of the parts is not a gear! It just holds everything together. Do you know which?
+[Time: Hours: 00, Minutes: 33, Seconds: 34] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 33, Seconds: 38] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+Lerobot2 tasks: pick small yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 35, Seconds: 38] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 35, Seconds: 41] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 37, Seconds: 41] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 37, Seconds: 43] Task Manager:
+Try connecting two gears by their edges this time. What happens when you rotate one?
+[Time: Hours: 00, Minutes: 39, Seconds: 43] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 39, Seconds: 45] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+Lerobot2 tasks: pick small yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 41, Seconds: 44] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 41, Seconds: 45] Task Manager:
+Try a pair that meets at an angle instead of side by side?
+[Time: Hours: 00, Minutes: 43, Seconds: 45] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 43, Seconds: 46] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 45, Seconds: 46] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 45, Seconds: 48] Task Manager:
+Try connecting two gears by their edges this time. What happens when you rotate one?
+[Time: Hours: 00, Minutes: 47, Seconds: 47] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 47, Seconds: 49] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 49, Seconds: 49] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 49, Seconds: 50] Task Manager:
+Try a pair that meets at an angle instead of side by side?
+[Time: Hours: 00, Minutes: 51, Seconds: 50] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 51, Seconds: 53] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 53, Seconds: 52] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 53, Seconds: 54] Task Manager:
+Remember to slow down and think carefully about how the gears fit together.
+[Time: Hours: 00, Minutes: 55, Seconds: 54] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 55, Seconds: 57] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 57, Seconds: 57] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 58, Seconds: 00] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+Lerobot2 tasks: pick small yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 59, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 01, Minutes: 00, Seconds: 02] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 01, Minutes: 02, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 01, Minutes: 02, Seconds: 06] Task Manager:
+I'm here to help, but I can't assist with gear assembly just yet. Please try on your own for a little while. I can help you in  0 minute and 59 seconds.  Keep going!
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 03] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick yellow gear
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot2, Lerobot1]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red gear
+Lerobot2 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 06, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 11] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 10] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 14] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red gear
+Lerobot2 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 05] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 11] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 08, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 14] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 02] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 06, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 09, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 01, Seconds: 05] Task Manager:
+Seconds have elapsed
+[Time: Hours: 00, Minutes: 01, Seconds: 29] Task Manager:
+Seconds have elapsed
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick small yellow gear
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot2, Lerobot1]
+[Time: Hours: 00, Minutes: 06, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 19] Task Manager:
+Independent Tasks:
+Lerobot2 tasks: pick small yellow gear
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot2, Lerobot1]
+[Time: Hours: 00, Minutes: 08, Seconds: 19] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 22] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick green gear
+Lerobot2 tasks: pick red gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 21] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 25] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 24] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 27] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick grey gear
+Lerobot2 tasks: pick yellow gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 00, Seconds: 35] Task Manager:
+Seconds have elapsed
+[Time: Hours: 00, Minutes: 00, Seconds: 38] Task Manager:
+Seconds have elapsed
+[Time: Hours: 00, Minutes: 00, Seconds: 44] Task Manager:
+Seconds have elapsed
+[Time: Hours: 00, Minutes: 00, Seconds: 47] Task Manager:
+Seconds have elapsed
+****************   NEW EXPERIMENT   ********************** 
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 00] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 03] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 06, Seconds: 02] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 05] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow
+Lerobot2 tasks: pick grey
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 09] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red
+Lerobot2 tasks: pick green
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 11] Task Manager:
+Let's slow down and think carefully about the steps you're taking. Consider how each piece interacts with the others.
+[Time: Hours: 00, Minutes: 14, Seconds: 10] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 12] Task Manager:
+Let's slow down and think carefully about the steps you're taking. Consider how each piece interacts with the others.
+[Time: Hours: 00, Minutes: 16, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 14] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow
+Lerobot2 tasks: pick grey
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 18, Seconds: 13] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 18, Seconds: 17] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red
+Lerobot2 tasks: pick green
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 20, Seconds: 16] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 20, Seconds: 19] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+[Time: Hours: 00, Minutes: 20, Seconds: 32] Human: can u help me with the brown gear
+[Time: Hours: 00, Minutes: 20, Seconds: 35] Task Manager:
+Which characteristics of the brown piece do you think might be important for connecting it with other parts?
+[Time: Hours: 00, Minutes: 22, Seconds: 34] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 22, Seconds: 37] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1]
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 03, Seconds: 59] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 04] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 06, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow
+Lerobot2 tasks: pick grey
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 08, Seconds: 06] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 08] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 10, Seconds: 07] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 11] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow
+Lerobot2 tasks: pick grey
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 12, Seconds: 10] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 12, Seconds: 12] Task Manager:
+Which pair of gears seems smoother when their circumferences meet properly?
+[Time: Hours: 00, Minutes: 14, Seconds: 11] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 14, Seconds: 14] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow
+Lerobot2 tasks: pick grey
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 16, Seconds: 13] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 16, Seconds: 15] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red
+Lerobot2 tasks: pick green
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 18, Seconds: 15] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 18, Seconds: 19] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick small yellow
+Lerobot2 tasks: pick brown
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 20, Seconds: 18] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 20, Seconds: 22] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick red
+Lerobot2 tasks: pick green
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 22, Seconds: 21] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 22, Seconds: 23] Task Manager:
+Take a moment to slow down and think carefully about your next steps.
+[Time: Hours: 00, Minutes: 24, Seconds: 22] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 24, Seconds: 26] Task Manager:
+Take a moment to slow down and think carefully about your next steps.
+[Time: Hours: 00, Minutes: 26, Seconds: 25] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 26, Seconds: 27] Task Manager:
+Take a moment to slow down and think carefully about your next steps.
+[Time: Hours: 00, Minutes: 28, Seconds: 26] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 28, Seconds: 27] Task Manager:
+Take a moment to slow down and think carefully about your next steps.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 04] Task Manager:
+Please slow down and think carefully about the task at hand.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 06] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick yellow gear
+Lerobot2 tasks: pick grey gear
+multirobot_list: []
+singlerobot_list: [Lerobot1, Lerobot2]
+[Time: Hours: 00, Minutes: 06, Seconds: 06] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 06, Seconds: 08] Task Manager:
+Take a moment to slow down and think carefully about the task at hand. Consider how the gears interact with each other and how their shapes can affect their function.
+[Time: Hours: 00, Minutes: 08, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 08, Seconds: 09] Task Manager:
+Take a moment to slow down and think carefully about the task at hand. Consider how the gears interact with each other and how their shapes can affect their function.
+[Time: Hours: 00, Minutes: 10, Seconds: 09] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 10, Seconds: 10] Task Manager:
+Take a moment to slow down and think carefully about the task at hand. Consider how the gears interact with each other and how their shapes can affect their function.
+****************   NEW EXPERIMENT   ********************** 
+[Time: Hours: 00, Minutes: 04, Seconds: 01] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 05] Task Manager:
+It's time to slow down and think carefully about your next steps. Take a moment to consider the gears and how they interact.
+[Time: Hours: 00, Minutes: 05, Seconds: 05] Task Manager:
+Seconds have elapsed
+[Time: Hours: 00, Minutes: 07, Seconds: 04] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 07, Seconds: 09] Task Manager:
+It's time to slow down and think carefully about your next steps. Take a moment to consider the gears and how they interact.
+[Time: Hours: 00, Minutes: 09, Seconds: 08] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 09, Seconds: 10] Task Manager:
+It's time to slow down and think carefully about your next steps. Take a moment to consider the gears and how they interact.
