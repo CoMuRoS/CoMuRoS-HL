@@ -12,7 +12,7 @@ class ESP32SwitchPublisher(Node):
         super().__init__('esp32_switch_publisher')
 
         # === ROS2 Publisher ===
-        self.publisher_ = self.create_publisher(String, '/speaking_switch_state', 10)
+        self.publisher_ = self.create_publisher(String, '/switch_state', 10)
         self.face_pub = self.create_publisher(Int32, '/face_mode', 10)
 
         # === TCP Client Config ===

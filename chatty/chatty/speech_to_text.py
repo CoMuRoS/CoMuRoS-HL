@@ -18,7 +18,7 @@ class WhisperSubscriber(Node):
         use_cuda = self.get_parameter("use_cuda").value
 
         self.audio_sub = self.create_subscription(Float32MultiArray, "/audio_stream",self.audio_callback, 10)
-        self.switch_sub = self.create_subscription(String, "/speaking_switch_state",self.switch_callback, 10)
+        self.switch_sub = self.create_subscription(String, "/switch_state",self.switch_callback, 10)
 
         self.pub = self.create_publisher(String, "/chat/input", 10)
         self.face_mode_pub = self.create_publisher(Int32, "/face_mode", 10)

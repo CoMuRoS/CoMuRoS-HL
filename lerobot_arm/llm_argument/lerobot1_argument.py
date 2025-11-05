@@ -269,19 +269,19 @@ def pick_the_object(object_name):
     request.robot_type = "so101_follower"
     request.robot_port = "/dev/ttyACM0"
     request.robot_id = "follower_0"
+    request.replay_episode = 0
 
     # Choose dataset repo_id based on object name
     if object_name == "green gear":
         request.repo_id = "SurajChess/so101-rightarm-greengear1"
     elif object_name == "brown gear":
-        request.repo_id = "SurajChess/so101-rightarm-browngear1"
+        request.repo_id = "SurajChess/so101-rightarm-browngear1_"
     elif object_name == "grey gear":
         request.repo_id = "SurajChess/so101-rightarm-greygear1"
     else:
-        node.get_logger().warn(f"⚠️ Unknown object '{object_name}', no matching repo_id!")
+        node.get_logger().warn(f"Unknown object '{object_name}', no matching repo_id!")
         return
 
-    request.replay_episode = 0
 
     # Send request
     node.get_logger().info("Sending replay request to service...")
@@ -371,16 +371,6 @@ def main():
     time.sleep(1)
 
 
-def main_():
-    time.sleep(1)
-    print(f"Waiting for the code to be exe...")
-    time.sleep(3)
-    for _ in range(1):  # Change range for more iterations
-        pick_green_object()
-        pick_grey_object()
-        pick_brown_object()
-    tasks_completed()
 
 if __name__ == "__main__":
     main()
-    # main_()

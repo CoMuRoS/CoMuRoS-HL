@@ -40,46 +40,25 @@ def generate_launch_description():
         output="screen"
     )
 
-    # lerobot1_server = Node(
-    #     package=pkg,
-    #     executable='lerobot_server',
-    #     name='lerobot1_server',
-    #     arguments=["lerobot1"],
-    #     output="screen"
-    # )
-    # lerobot2_server = Node(
-    #     package=pkg,
-    #     executable='lerobot_server',
-    #     name='lerobot2_server',
-    #     arguments=["lerobot2"],
-    #     output="screen"
-    # )
+    lerobot1_start_handler = RegisterEventHandler(
+        event_handler=OnProcessStart(
+            target_action=lerobot1_state_pub,
+            on_start=[lerobot1_llm]
+        )
+    )
+
+    lerobot2_start_handler = RegisterEventHandler(
+        event_handler=OnProcessStart(
+            target_action=lerobot2_state_pub,
+            on_start=[lerobot2_llm]
+        )
+    )
 
     return LaunchDescription([
-        # lerobot1_server,
-        # lerobot2_server,
 
-        # Start state publishers only after servers are running
-        # RegisterEventHandler(
-        #     OnProcessStart(
-        #         target_action=lerobot2_server,
-        #         on_start=[lerobot1_state_pub, lerobot2_state_pub],
-        #     )
-        # ),
-
-        # Start LLMs only after state publishers are running
-        # RegisterEventHandler(
-        #     OnProcessStart(
-        #         target_action=lerobot2_state_pub,
-        #         on_start=[lerobot1_llm, lerobot2_llm],
-        #     )
-        # ),
-
-        # lerobot1_server,
-        # lerobot2_server,
-        # lerobot1_state_pub,
-        # lerobot2_state_pub,
-        lerobot1_llm,
-        lerobot2_llm
+        lerobot1_state_pub,
+        lerobot2_state_pub,
+        lerobot1_start_handler,
+        lerobot2_start_handler,
         
     ])

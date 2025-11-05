@@ -48,13 +48,13 @@ class ChatGUI(Node):
             "x_arm_msg": "#3A9026" , # Purple 
             "lerobot1_msg": "#FF69B4",  # Hot Pink
             "lerobot2_msg": "#80E480",  # Deep Pink
-            "tutorbot_msg": "#20B2AA",  # Light Sea Green
+            "clock_msg": "#20B2AA",  # Light Sea Green
             
             # here you can add more colors for different robots or messages
         }
 
         self.window = ctk.CTk()
-        self.window.title("Interactive Chat Interface")
+        self.window.title("CoMuRoS")
         self.window.geometry("700x600")
         self.window.configure(fg_color=self.colors["bg_light"])
 
@@ -231,6 +231,16 @@ class ChatGUI(Node):
             align = "w"
 
 
+        elif "Lerobot1 (msg)" in text_line :
+            text_line = text_line.replace("Unknown:", "").strip()
+            text_line = text_line.replace("(msg)", "").strip()
+            text_line = text_line.replace(":", "").strip()
+            message_color = self.colors["lerobot1_msg"]
+            label_text = "Lerobot1"
+            text_line = text_line.replace("Lerobot1", "").strip()
+            align = "w"
+
+
         elif "Lerobot2 (msg)" in text_line :
             text_line = text_line.replace("Unknown:", "").strip()
             text_line = text_line.replace("(msg)", "").strip()
@@ -241,24 +251,15 @@ class ChatGUI(Node):
             align = "w"
 
 
-        elif "Tutorbot (msg)" in text_line :
+        elif "Clock (msg)" in text_line :
             text_line = text_line.replace("Unknown:", "").strip()
             text_line = text_line.replace("(msg)", "").strip()
             text_line = text_line.replace(":", "").strip()
-            message_color = self.colors["tutorbot_msg"]
-            label_text = "Tutorbot"
-            text_line = text_line.replace("Tutorbot", "").strip()
+            message_color = self.colors["clock_msg"]
+            label_text = "Clock"
+            text_line = text_line.replace("Clock", "").strip()
             align = "w"
 
-
-        elif "Lerobot1 (msg)" in text_line :
-            text_line = text_line.replace("Unknown:", "").strip()
-            text_line = text_line.replace("(msg)", "").strip()
-            text_line = text_line.replace(":", "").strip()
-            message_color = self.colors["lerobot1_msg"]
-            label_text = "Lerobot1"
-            text_line = text_line.replace("Lerobot1", "").strip()
-            align = "w"
 
         elif "Task Manager" in text_line or "Unknown" in text_line :
             text_line = text_line.replace("Task Manager:", "").strip()

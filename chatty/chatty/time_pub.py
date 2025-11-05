@@ -22,7 +22,7 @@ class TimePublisher(Node):
         # Format elapsed time as HH:MM:SS (like datetime)
         msg.data = f"Hours: {hours:02d}, Minutes: {minutes:02d}, Seconds: {seconds:02d}"
         self.publisher_.publish(msg)
-        # self.get_logger().info(f"Published: '{msg.data}'")
+        self.get_logger().info(f"Published: '{msg.data}'")
 
 def main(args=None):
     rclpy.init(args=args)

@@ -1,0 +1,7 @@
+*********     NEW EXPERIMNET           ********* 
+[Time: Hours: 00, Minutes: 04, Seconds: 03] Clock (msg): [EVENT]120 Seconds have elapsed
+[Time: Hours: 00, Minutes: 04, Seconds: 07] Task Manager:
+Independent Tasks:
+Lerobot1 tasks: pick brown piece
+multirobot_list: []
+singlerobot_list: [Lerobot1]

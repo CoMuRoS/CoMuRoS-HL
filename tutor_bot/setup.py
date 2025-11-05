@@ -13,6 +13,7 @@ setup(
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
         (os.path.join('share', package_name, 'videos'), glob('videos/*')),
+        (os.path.join('share', package_name, 'launch'), glob('launch/*')),
 
     ],
     install_requires=['setuptools'],
@@ -32,6 +33,8 @@ setup(
             'facial_expression = tutor_bot.facial_expression:main',
             'esp32_switch_publisher = tutor_bot.esp32_switch_pub:main',
             'text_to_speech = tutor_bot.text_to_speech:main',
+            'event_selector = tutor_bot.event_selector:main',
+            'event_selector1 = tutor_bot.event_selector1:main',
 
         ],
     },

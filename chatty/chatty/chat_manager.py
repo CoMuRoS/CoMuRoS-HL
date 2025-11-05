@@ -6,6 +6,7 @@ from std_srvs.srv import Trigger
 from ament_index_python.packages import get_package_share_directory
 import os
 import datetime
+import re
 
 class ChatManager(Node):
     """
@@ -18,6 +19,7 @@ class ChatManager(Node):
     def __init__(self):
         super().__init__("chat_manager")
         self.chat_log = []
+        self.current_time = f"Hours: {00}, Minutes: {00}, Seconds: {00}"
 
         self.get_logger().info("[ChatManager] Initializing...")
 
@@ -29,6 +31,9 @@ class ChatManager(Node):
         self.output_pub = self.create_publisher(String, "/chat/output", 10)
         self.history_pub = self.create_publisher(String, "/chat/history", 10)
         self.timesub = self.create_subscription(String, "/current_time", self.handle_time, 10)
+
+        self.feedback_sub = self.create_subscription(String, '/switch_state', self.feedback_callback, 10)
+
 
         # History Retrieval Service
         self.history_service = self.create_service(Trigger, "get_chat_history", self.handle_history)
@@ -42,6 +47,14 @@ class ChatManager(Node):
 
         script_name_current = "chat_history_current.txt"
         self.file_path_current = os.path.join(package_path, directry, script_name_current)
+     
+     
+        self.declare_parameter("student", 0)
+        self.student = self.get_parameter("student").get_parameter_value().integer_value
+
+        script_name_student = f"chat_history_student_{self.student}.txt"
+        self.file_path_student = os.path.join(package_path, directry, script_name_student)
+
         self.clean_current_history()
 
         self.get_logger().info("[ChatManager] Ready and running.")
@@ -62,21 +75,41 @@ class ChatManager(Node):
         self.current_time = msg.data
         # self.get_logger().info(f"[ChatManager] Current time updated to {self.current_time}")
 
-    def handle_input(self, msg):
+    def feedback_callback(self, msg: String):
+        if msg.data.strip() == "PUSH1=PRESSED":
+            feedback = "GOOD"
+        elif msg.data.strip() == "PUSH2=PRESSED":
+            feedback = "BAD"
+        else:
+            feedback = msg.data
+        self.chat_entry = f"\n[Time: {self.current_time}] Feedback: {feedback}\n"
+
+        # Store in chat history
+        self.chat_log.append(self.chat_entry)
+
+  
+        # Publish full history
+        history_msg = String()
+        history_msg.data = "\n".join(self.chat_log)
+        self.history_pub.publish(history_msg)
+        self.save_history_current()
+
+
+    def handle_input(self, msg:String):
         """Handles incoming chat messages and distributes them."""
         # timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         # if not timestamp :
             # timestamp = self.current_time
-
+        
         timestamp = self.current_time
         parts = msg.data.split("|", 1)
 
         if len(parts) == 2:
             role, content = parts[0].strip(), parts[1].strip()
-            self.chat_entry = f"[{timestamp}] {role.capitalize()}: {content}"
+            self.chat_entry = f"[Time: {timestamp}] {role.capitalize()}: {content}"
         else:
             role, content = "Task Manager", msg.data
-            self.chat_entry = f"[{timestamp}] {role}:\n{content}"
+            self.chat_entry = f"[Time: {timestamp}] {role}:\n{content}"
 
         self.get_logger().info(f"[ChatManager] Received on /input-> {self.chat_entry}")
 
@@ -105,6 +138,7 @@ class ChatManager(Node):
         """Appends new chat messages to history file on shutdown."""
         try:
             with open(self.file_path, "a") as file:
+                file.write(f"****************   NEW EXPERIMENT   ********************** \n")
                 for line in self.chat_log:
                     file.write(line + "\n")
             self.get_logger().info(f"[ChatManager] Appended {len(self.chat_log)} new messages to {self.file_path}.")
@@ -115,8 +149,13 @@ class ChatManager(Node):
         """Cleans the current chat history file on startup."""
         try:
             with open(self.file_path_current, "w") as file:
-                file.write("")  # Clear the file
+                file.write("*********     NEW EXPERIMNET           ********* \n")  # Clear the file
             self.get_logger().info(f"[ChatManager] Cleared current history file at {self.file_path_current}.")
+
+            with open(self.file_path_student, "a") as file:
+                file.write(f"*********     NEW EXPERIMNET           ********* \nStudent {self.student}")  # Clear the file
+            self.get_logger().info(f"[ChatManager] Cleared current history file at {self.file_path_student}.")
+
         except Exception as e:
             self.get_logger().error(f"[ChatManager] Failed to clear current history: {e}")
 
@@ -124,10 +163,13 @@ class ChatManager(Node):
         """Appends new chat messages to current history file on chat output."""
         try:
             with open(self.file_path_current, "a") as file:
-                # for line in self.chat_log:
-                #     file.write(line + "\n")
                 file.write(self.chat_entry + "\n")
             self.get_logger().info(f"[ChatManager] Appended {len(self.chat_log)} new messages to {self.file_path_current}.")
+
+            with open(self.file_path_student, "a") as file:
+                file.write(self.chat_entry + "\n")
+            self.get_logger().info(f"[ChatManager] Appended {len(self.chat_log)} new messages to {self.file_path_student}.")
+
         except Exception as e:
             self.get_logger().error(f"[ChatManager] Failed to save history: {e}")
 

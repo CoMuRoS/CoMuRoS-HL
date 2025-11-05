@@ -6,7 +6,7 @@ import rclpy
 import subprocess
 from rclpy.node import Node
 from std_msgs.msg import String
-import threading
+
 import os
 import sys
 from ament_index_python.packages import get_package_share_directory
@@ -274,21 +274,6 @@ class LerobotLLM(Node):
             print("callback end")
 
 
-            # threading.Thread(
-            #     target=self.wait_for_subprocess_and_complete,
-            #     args=(lerobot_task,),
-            #     daemon=True
-            # ).start()
-
-
-            # # Wait until the subprocess finishes
-            # print("Waiting for subprocess to finish...")
-            # while self.subprocess_instance:
-            #     print("Waiting inside for subprocess to finish...")
-            #     self.subprocess_instance.wait()
-
-            # self.lerobot_tasks_completed(lerobot_task)
-
         except json.JSONDecodeError:
             self.get_logger().error("Failed to decode JSON message.")
 
@@ -392,10 +377,15 @@ def main(args=None):
     clear_files(name)
     rclpy.init(args=args)
     node = LerobotLLM(name)
-    rclpy.spin(node)
-    node.destroy_node()
-    rclpy.shutdown()
-
-
+    
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        node.get_logger().info("Keyboard interrupt detected. Shutting down.")
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+    
+    
 if __name__ == "__main__":  # Fixed main guard
     main()

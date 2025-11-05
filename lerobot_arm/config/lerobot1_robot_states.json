@@ -1,0 +1,3 @@
+{
+    "message": "{\"lerobot1\": {\"relative_position\": \"Fixed\", \"relative_orientation\": \"Facing forward\", \"carry_state\": \"Empty\", \"arm_state\": \"Stowed\", \"mode\": \"Idle\"}, \"lerobot2\": {\"relative_position\": \"Fixed\", \"relative_orientation\": \"Facing right\", \"carry_state\": \"Empty\", \"arm_state\": \"Stowed\", \"mode\": \"Idle\"}}"
+}

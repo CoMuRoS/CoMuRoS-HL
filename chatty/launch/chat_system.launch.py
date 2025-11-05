@@ -12,6 +12,11 @@ def generate_launch_description():
     model_arg = DeclareLaunchArgument(
         'model', default_value='4', description='Model number'
     )
+
+    student_arg = DeclareLaunchArgument(
+        'student', default_value='0', description='Student number'
+    )
+
     config_file_arg = DeclareLaunchArgument(
         'config_file', default_value='robot_config_assmble_help', description='Config file name'
     )
@@ -25,6 +30,7 @@ def generate_launch_description():
     model = LaunchConfiguration('model')
     config_file = LaunchConfiguration('config_file')
     use_audio = LaunchConfiguration('use_audio')
+    student = LaunchConfiguration('student')
 
     # -------------------- Node Definitions --------------------
     chat_gui = Node(
@@ -38,7 +44,10 @@ def generate_launch_description():
         package='chatty',
         executable='chat_manager',
         name='chat_manager',
-        parameters=[{'config_file': config_file}],
+        parameters=[
+            {'config_file': config_file},
+            {'student': student}
+            ],
 
         output='screen'
     )
@@ -47,7 +56,10 @@ def generate_launch_description():
         package='chatty',
         executable='task_manager',
         name='task_manager',
-        parameters=[{'model': model}, {'config_file': config_file}],
+        parameters=[
+            {'model': model},
+            {'config_file': config_file}
+            ],
         output='screen'
     )
 
@@ -75,11 +87,12 @@ def generate_launch_description():
     # -------------------- Return LaunchDescription --------------------
     return LaunchDescription([
         model_arg,
+        student_arg,
         config_file_arg,
         use_audio_arg,
         chat_gui,
         chat_manager,
         task_manager,
         include_audio_convertor,
-        time_publisher
+        # time_publisher
     ])

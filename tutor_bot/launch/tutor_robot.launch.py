@@ -30,8 +30,16 @@ def generate_launch_description():
         output='screen'
     )
 
+    tts = Node(
+        package='tutor_bot',
+        executable='text_to_speech',
+        name='tts_speaker',
+        output='screen'
+    )
+
     return LaunchDescription([
-        timer_,
-        face,
-        esp32,
+        # timer_,
+        # face,
+        # esp32,
+        tts
     ])

@@ -272,11 +272,11 @@ def pick_the_object(object_name):
 
     # Choose dataset repo_id based on object name
     if object_name == "red gear":
-        request.repo_id = "SurajChess/so101-leftarm-redgear1"
+        request.repo_id = "SurajChess/so101-leftarm-redgear1_"
     elif object_name == "yellow gear":
-        request.repo_id = "SurajChess/so101-leftarm-yellowgear1"
+        request.repo_id = "SurajChess/so101-leftarm-yellowgear1__"
     elif object_name == "small yellow gear":
-        request.repo_id = "SurajChess/so101-leftarm-smallyellowgear1"
+        request.repo_id = "SurajChess/so101-leftarm-smallyellowgear1__"
     else:
         node.get_logger().warn(f"Unknown object '{object_name}', no matching repo_id!")
         return
@@ -369,16 +369,6 @@ def main():
     time.sleep(1)
 
 
-def main_():
-    time.sleep(1)
-    print(f"Waiting for the code to be exe...")
-    time.sleep(3)
-    for _ in range(1):  # Change range for more iterations
-        pick_red_object()
-        pick_yellow_object()
-        pick_small_yellow_object()
-        tasks_completed()
 
 if __name__ == "__main__":
     main()
-    # main_()

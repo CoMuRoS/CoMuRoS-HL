@@ -4,106 +4,172 @@ from rclpy.node import Node
 from std_msgs.msg import String, Int32
 import edge_tts
 from pydub import AudioSegment
-import os
-import tempfile
-import re
-import threading
 import subprocess
+import tempfile
+import os
+import re
 import asyncio
+import threading
+import random
+from queue import Queue, Empty
+import xml.sax.saxutils 
 
 class TTSSpeaker(Node):
     def __init__(self):
-        super().__init__("tts_speaker")
-        # Declare parameters for voice selection
-        self.declare_parameter("voice_name", "en-CA-ClaraNeural")  # Male voice to differ from female
-        # Subscribe to /chat/output topic
-        self.sub = self.create_subscription(String, "/chat/output", self.chat_output_callback, 10)
-        # Publisher for /face_mode topic
-        self.face_mode_pub = self.create_publisher(Int32, "/face_mode", 10)
-        self.get_logger().info("TTS Speaker node started. Listening for Task Manager messages on /chat/output.")
-        # Lock to ensure thread-safe TTS operations
-        self.tts_lock = threading.Lock()
-        # Timer for continuous publishing
-        self.face_mode_timer = None
-        self.is_speaking = False
+        super().__init__('tts_speaker')
 
-    def publish_face_mode(self):
-        """Publish -1 to /face_mode while speaking."""
-        if self.is_speaking:
-            face_mode_msg = Int32()
-            face_mode_msg.data = -1
-            self.face_mode_pub.publish(face_mode_msg)
-            self.get_logger().debug("Published -1 to /face_mode")
+        # Parameters
+        self.declare_parameter('voice_name', 'en-CA-ClaraNeural')
+        self.declare_parameter('speech_rate', '-10%')
 
-    def chat_output_callback(self, msg):
-        """Callback for /chat/output topic."""
-        if "Task Manager:" in msg.data:
-            match = re.search(r"Task Manager:\s*(.+)", msg.data)
-            if match:
-                text = match.group(1).strip()
-                self.get_logger().info(f"Extracted Task Manager text: {text}")
-                threading.Thread(target=lambda: asyncio.run(self.speak_text(text))).start()
-            else:
-                self.get_logger().warn("Failed to extract Task Manager text from message.")
-        else:
-            self.get_logger().debug("Ignoring non-Task Manager message.")
+        # ROS interfaces
+        self.sub = self.create_subscription(String, '/chat/output', self.chat_output_callback, 10)
+        self.face_pub = self.create_publisher(Int32, '/face_mode', 10)
 
-    async def speak_text(self, text):
-        """Convert text to speech with Edge TTS and play it without effects."""
-        with self.tts_lock:
+        # --- Precompiled regex for speed
+        # self.task_regex = re.compile(r'Task Manager:\s*(.+)', re.IGNORECASE)
+        self.task_regex = re.compile(r'Task Manager:\s*(.+)', re.IGNORECASE | re.DOTALL)
+
+
+        # --- Filter keywords and fallback attention sentences
+        self.skip_keywords = ["independent task", "plan", "insdependent"]
+        # self.never_speak_words = ["quota", "four", "multi-robot task completed successfully","excellent"]
+        self.never_speak_words = ["all the helps are used", "multi-robot task completed successfully","excellent work"]
+        
+        self.attention_list = [
+            # "Let me give you a hint!",
+            # "Here's a small clue check this out!",
+            # "Here's a little hint for you!",
+            # "A small hint coming your way!",
+            "Hey, You may try this!",
+            # ""
+
+        ]
+
+
+        # --- Queue and worker thread
+        self.tts_queue = Queue()
+        self.stop_event = threading.Event()
+        self.loop = asyncio.new_event_loop()
+        self.worker_thread = threading.Thread(target=self.tts_worker, daemon=True)
+        self.worker_thread.start()
+
+        self.get_logger().info("TTSSpeaker active: Listening for Task Manager messages on /chat/output")
+
+    def chat_output_callback(self, msg: String):
+        """Handle new chat message and queue TTS if relevant."""
+        def sanitize_for_tts(text: str) -> str:
+            """Remove characters that might hinder text-to-speech processing."""
+            import re
+            # Replace all newline variants, tabs, and disruptive characters with a single space
+            text = re.sub(r'[\n\r\f\v\t*(){}[\]<>]+', ' ', text)
+            # Normalize all whitespace (including multiple spaces) to a single space
+            text = re.sub(r'\s+', ' ', text)
+            # Strip leading/trailing spaces
+            return text.strip()
+
+        match = self.task_regex.search(msg.data)
+        if match:
+            text = match.group(1).strip()
+            lower_text = text.lower()
+            # Sanitize the text for TTS
+
+            # with open("sanitized_output.txt", "a", encoding="utf-8") as file:
+            #     file.write(lower_text + "\n")
+
+            sanitized_text = sanitize_for_tts(lower_text)
+            self.get_logger().info(f"Sanitized text: {repr(sanitized_text)}")  # Debug log with repr
+            
+            # Save sanitized text to a file
+            # with open("sanitized_output.txt", "a", encoding="utf-8") as file:
+            #     file.write(sanitized_text + "\n")
+            
+            if any(nsw in sanitized_text for nsw in self.never_speak_words):
+                return
+
+            # If text contains skip keywords → speak attention grabber instead
+            if any(kw in sanitized_text for kw in self.skip_keywords):
+                self.get_logger().info(f"Skipping due to keyword match: {sanitized_text}")
+                attention_text = random.choice(self.attention_list)
+                self.tts_queue.put(attention_text)
+                self.get_logger().info(f"Triggered attention phrase: {attention_text}")
+                return
+            
+            self.tts_queue.put(sanitized_text)
+            self.get_logger().info(f"Queued for TTS: {sanitized_text[:150]}{'...' if len(sanitized_text) > 150 else ''}")
+
+    def tts_worker(self):
+        """Background worker for sequential TTS processing."""
+        asyncio.set_event_loop(self.loop)
+        self.loop.run_until_complete(self._tts_loop())
+
+    async def _tts_loop(self):
+        """Async loop to continuously process queued text."""
+        while not self.stop_event.is_set():
             try:
-                self.get_logger().info(f"Generating speech for: {text}")
-                # Get voice parameter
-                voice_name = self.get_parameter("voice_name").value
-                # Create temporary files for MP3 and WAV
-                with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as temp_mp3, \
-                     tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as temp_wav:
-                    temp_mp3_filename = temp_mp3.name
-                    temp_wav_filename = temp_wav.name
-                    # Generate speech with Edge TTS (no pitch or rate modifications)
-                    communicate = edge_tts.Communicate(text, voice_name)
-                    await communicate.save(temp_mp3_filename)
-                    self.get_logger().info(f"Generated MP3 file: {temp_mp3_filename}")
-                    # Convert MP3 to WAV for aplay compatibility
-                    audio = AudioSegment.from_mp3(temp_mp3_filename)
-                    audio.export(temp_wav_filename, format="wav")
-                    self.get_logger().info(f"Converted to WAV: {temp_wav_filename}")
-                    # Start publishing -1 to /face_mode at 10 Hz
-                    self.is_speaking = True
-                    self.face_mode_timer = self.create_timer(0.1, self.publish_face_mode)
-                    # Play the audio using aplay
-                    subprocess.run(["aplay", "-D", "default", "--quiet", temp_wav_filename], check=True)
-                    # Stop publishing
-                    self.is_speaking = False
-                    if self.face_mode_timer:
-                        self.face_mode_timer.cancel()
-                        self.face_mode_timer = None
-                    self.get_logger().info("Finished speaking.")
-                    # Clean up temporary files
-                    os.remove(temp_mp3_filename)
-                    os.remove(temp_wav_filename)
+                text = await asyncio.to_thread(self.tts_queue.get, True, 0.2)
+                await self.speak_text(text)
+                self.tts_queue.task_done()
+            except Empty:
+                await asyncio.sleep(0.05)
             except Exception as e:
-                self.get_logger().error(f"TTS or playback error: {str(e)}")
-                # Ensure timer is stopped on error
-                self.is_speaking = False
-                if self.face_mode_timer:
-                    self.face_mode_timer.cancel()
-                    self.face_mode_timer = None
+                self.get_logger().error(f"TTS loop error: {e}")
+
+    async def speak_text(self, text: str):
+        """Convert text to speech and play sequentially."""
+        voice = self.get_parameter('voice_name').value
+        speech_rate = self.get_parameter('speech_rate').value
+
+        self.publish_face_mode(-1)
+
+        mp3_path, wav_path = None, None
+        try:
+            with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as mp3_file:
+                mp3_path = mp3_file.name
+            wav_path = mp3_path.replace('.mp3', '.wav')
+
+            # Generate TTS
+            # await edge_tts.Communicate(text, voice).save(mp3_path)
+            communicate = edge_tts.Communicate(text, voice, rate=speech_rate)
+            await communicate.save(mp3_path)
+
+            # Convert and play
+            AudioSegment.from_mp3(mp3_path).export(wav_path, format='wav')
+            subprocess.run(["aplay", "-D", "default", "--quiet", wav_path], check=True)
+
+        except Exception as e:
+            self.get_logger().error(f"TTS error: {e}")
+        finally:
+            self.publish_face_mode(0)
+            for f in [mp3_path, wav_path]:
+                if f and os.path.exists(f):
+                    os.remove(f)
+            self.get_logger().info("Speech complete.")
+
+    def publish_face_mode(self, value: int):
+        msg = Int32()
+        msg.data = value
+        self.face_pub.publish(msg)
+
+    def destroy_node(self):
+        """Shutdown cleanly."""
+        self.stop_event.set()
+        self.loop.call_soon_threadsafe(self.loop.stop)
+        self.worker_thread.join(timeout=1.0)
+        super().destroy_node()
+
 
 def main(args=None):
-    if not rclpy.ok():
-        rclpy.init(args=args)
+    rclpy.init(args=args)
     node = TTSSpeaker()
     try:
         rclpy.spin(node)
     except KeyboardInterrupt:
         pass
     finally:
-        if node.face_mode_timer:
-            node.face_mode_timer.cancel()
         node.destroy_node()
-        if rclpy.ok():
-            rclpy.shutdown()
+        rclpy.shutdown()
+
 
 if __name__ == "__main__":
     main()

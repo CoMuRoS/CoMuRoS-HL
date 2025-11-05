@@ -14,14 +14,14 @@ class FacialExpression(Node):
 
         # --- Locate package data directory ---
         package_name = "tutor_bot"        # ← change if your package name differs
-        data_dir = "videos"              # folder inside share/<pkg>/
+        data_dir = "videos"               # folder inside share/<pkg>/
         package_path = get_package_share_directory(package_name)
         self.video_dir = os.path.join(package_path, data_dir)
 
         # --- Map expression modes to video paths ---
         self.video_map = {
             0: os.path.join(self.video_dir, "watching.mp4"),
-            1: os.path.join(self.video_dir, "listening.mp4"),
+            1: os.path.join(self.video_dir, "listening2.mp4"),
             -1: os.path.join(self.video_dir, "speaking.mp4"),
         }
 
@@ -36,12 +36,18 @@ class FacialExpression(Node):
             Int32, '/face_mode', self.mode_callback, 10
         )
 
+        # --- ROS 2 parameter for monitor index ---
+        self.declare_parameter("monitor_index", 1)
+        self.monitor_index = (
+            self.get_parameter("monitor_index").get_parameter_value().integer_value
+        )
+
         # --- Start display thread ---
         self.thread = threading.Thread(target=self.video_loop, daemon=True)
         self.thread.start()
 
         self.get_logger().info(
-            f"FacialExpression node started — default mode: watching (1)\nVideos at {self.video_dir}"
+            f"FacialExpression node started — default mode: watching (0)\nVideos at {self.video_dir}"
         )
 
     def open_video(self, mode):
@@ -64,7 +70,6 @@ class FacialExpression(Node):
 
         # Ignore duplicate messages
         if new_mode == self.current_mode:
-            # self.get_logger().debug(f"Ignoring duplicate mode: {new_mode}")
             return
 
         with self.lock:
@@ -76,20 +81,33 @@ class FacialExpression(Node):
                 self.cap.release()
             self.open_video(self.current_mode)
 
-
     def video_loop(self):
         import numpy as np
-        import pyautogui  # ← ensure installed: pip install pyautogui
+        from screeninfo import get_monitors  # ← supports multi-monitor setups
 
         window_name = "Facial Expression"
         cv2.namedWindow(window_name, cv2.WINDOW_NORMAL)
+
+        # --- Detect monitors ---
+        monitors = get_monitors()
+        if not monitors:
+            self.get_logger().warn("No monitors detected, defaulting to 1920x1080")
+            screen_w, screen_h = 1920, 1080
+            offset_x, offset_y = 0, 0
+        else:
+            idx = min(self.monitor_index, len(monitors) - 1)
+            mon = monitors[idx]
+            screen_w, screen_h = mon.width, mon.height
+            offset_x, offset_y = mon.x, mon.y
+            self.get_logger().info(
+                f"Using monitor {idx}: {screen_w}x{screen_h} at ({offset_x}, {offset_y})"
+            )
+
+        # Move and set fullscreen on the selected monitor
+        cv2.moveWindow(window_name, offset_x, offset_y)
         cv2.setWindowProperty(window_name, cv2.WND_PROP_FULLSCREEN, cv2.WINDOW_FULLSCREEN)
 
-        # Get true display resolution using pyautogui
-        screen_w, screen_h = pyautogui.size()
-        self.get_logger().info(f"Detected screen size: {screen_w}x{screen_h}")
-
-        # Open default video
+        # --- Open default video ---
         with self.lock:
             self.open_video(self.current_mode)
 
@@ -124,9 +142,6 @@ class FacialExpression(Node):
                 break
 
         cv2.destroyAllWindows()
-
-
-
 
     def destroy_node(self):
         self.running = False
